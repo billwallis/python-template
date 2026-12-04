@@ -21,7 +21,7 @@ jobs:
           cache: "pip"
 
       - name: 🔨 Install dependencies
-        run: pip install --editable . --group test
+        run: pip install --editable . --group test --uploaded-prior-to P7D
 
       - name: ✅ Run unit tests
         run: |
